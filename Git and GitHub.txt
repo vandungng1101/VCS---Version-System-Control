@@ -1,0 +1,119 @@
+***** GIT *****
+- Hệ thống quản lý các phiên bản(Cái gì đã thực hiện, ai đã làm, khi nào, tại sao làm,...)
+- VCS - Version system control
+
+*Benefits:
+- Không làm hỏng bất cứ gì vĩnh viễn 
+- Khôi phục, quay về các phiên bản trước đó - bất kỳ mọi phiên bản
+- Cộng tác trong một dự án
+- Phát triển không làm ảnh hưởng dự án cũ
+-----------------------------------------
+*Check Git on computer:
+CMD -> run: git --version
+Link download: https://git-scm.com/
+Use: Git Bash
+-----------------------------------------
+*Basic Terminal Commands:
+cd folder_name - thay đổi thư mục làm việc - change directory
+Ngoài ra có thể dùng cd folder_a/folder_b/folder_c
+cd .. - quay về thư mục trước thư mục đang làm việc
+
+Hiển thị danh sách folder và file:
+dir - windows
+ls - linux/MacOs
+
+=> Dọn sạch lệnh terminal bằng: clear
+
+=> Dùng mũi tên lên và xuống trên keyboard để quay lại các lệnh terminal đã dùng
+
+mkdir folder_name           tạo folder
+touch file_name             tạo file (Ex: touch git.txt)
+echo "content"              in xuất nội dung trên terminal
+echo "content" > file_name  ghi nội dung vào file đã có, nếu chưa có tự động tạo và ghi vào
+echo "content" >> file_name ghi đè nội dung đã có trong file đó và nếu chưa có file cũng
+tự động tạo và ghi vào
+
+Hiển thị nội dung file:
+cat file_name
+
+rm file_name      xóa file
+rm -d folder_name xóa folder rỗng
+rm -r folder_name xóa folder #rỗng
+------------------------------------------
+*REPOSITORY
+Repository - repo - Kho lưu trữ trung tâm, 
+Kho lưu trữ chứa mã nguồn và lịch sử thay đổi của dự án
+
+Commit - Một bản ghi lưu lại trạng thái thay đổi của dự án
+Branch - nhánh
+main/master - Tên nhánh
+merge/rebase - Gộp nhánh
+
+git status - Hiển thị trạng thái kho lưu trữ
+git log - Hiển thị lịch sử các commit
+
+*
+git init repo_name (Tạo thư mục đang làm việc thành một kho lưu trữ)
+git clone repo_name clone_repo_name tạo bản sao liên kết đến kho lưu trữ
+git config -l xem cấu hình config
+git config -l [--scope] [option name] [value]
+scope:
+--system Cấu hình áp dụng cho toàn hệ thống, thường ảnh hưởng đến tất cả người dùng
+--global Cấu hình áp dụng cho người dùng hiện tại, trên tất cả repository của người đó
+--local Cấu hình chỉ áp dụng cho repository hiện tại
+
+=> Config:
+git config --global user.name "userName"
+git config --global user.email "userEmail"
+Tương tự local hay system cũng vậy
+
+# [Working Directory] - git add -> [Staging Area] - git commit -> [Repo]
+
+git add .
+git add [một file hoặc nhiều file]  Ex: git add file1.txt file2.txt file3.txt
+
+git commit -m "content"
+
+.gitignore Bỏ qua các folder hoặc file không đưa lên staging area
+Tạo folder: .gitignore rồi thêm các folder hoặc file vào: hoặc
+Bỏ qua các file đuôi là *txt: *.txt
+Bỏ qua folder là test: test/
+--------------------------------------
+* Remote Repository/Central Repository:
+git init --bare repo_name
+git clone repo_name clone_repo_name
+git pull
+CREATE UPDATE DELETE 
+
+git add 
+git commit
+git push
+-------------------------------------
+*Conflict:
+
+-------------------------------------
+*Chuyển đổi giữa các commit:
+git checkout commit_hash
+-------------------------------------
+*Chuyển đổi giữa các nhánh:
+git branch branch_name   Tạo nhánh
+git checkout branch_name Chuyển sang nhánh branch_name
+git branch -l            Xem danh sách nhánh
+
+
+
+***** GitHub *****
+1. Clone From GitHub to Local:
+GitHub:
+Tạo Repo mới và nhớ thêm Add README.md
+Copy HTTPS
+
+Local:
+Chọn thư mục cần clone về
+Cấu hình config
+git clone HTTPS
+
+
+
+
+
