@@ -92,6 +92,27 @@ git push
 *Conflict:
 
 -------------------------------------
+*Git merge:
+Nhánh đang làm việc: git merge [tên nhánh cần gộp]
+(Các commit sau khi merge sẽ sắp xếp theo thứ tự thời gian từ trước đến sau)
+
+Git log --online Xem 1 commit gần nhất
+
+Nếu có conflict thì xử lý
+--------------------------------------
+*Git rebase:
+Nhánh đang làm việc: git rebase [tên nhánh cần gộp]
+
+git rebase --continue
+git rebase --skip
+------------------------------------
+*Xóa nhánh:
+git branch -d tên nhánh
+------------------------------------
+
+
+
+-------------------------------------
 *Chuyển đổi giữa các commit:
 git checkout commit_hash
 -------------------------------------
@@ -109,9 +130,24 @@ Tạo Repo mới và nhớ thêm Add README.md
 Copy HTTPS
 
 Local:
-Chọn thư mục cần clone về
-Cấu hình config
+Chọn nơi cần clone về
 git clone HTTPS
+Cấu hình config
+---------------
+2. Push from Local to GitHUb:
+Local:
+Chọn Project
+git init
+
+GitHub:
+Tạo repository rồi lấy HTTPS
+Không tạo README.md
+
+Local:
+git remote add origin HTTPS
+Cấu hình config
+git branch -M main thay đổi tên nhánh ở local cho giống tên nhánh trên github
+git push -u origin main
 
 
 
